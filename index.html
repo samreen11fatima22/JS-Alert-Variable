@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Story of JavaScript</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- <script src="JS/index.js" defer></script>
+  <script src="JS/script.js" defer></script>
+  <script src="JS/student-bio.js" defer></script> -->
+  <link href="CSS/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+
+    <main class="main">
+
+      <!-- HERO (CSS Grid) with navbar (Flexbox) on top -->
+      <section class="hero">
+        <video class="hero-video" src="images/loop1.mp4" autoplay muted loop playsinline></video>
+        <div class="hero-overlay"></div>
+
+        <nav class="navbar">
+          <a href="#" class="logo">JS<span>.</span></a>
+          <!-- <a href="#timeline" class="btn">See the timeline</a> -->
+        </nav>
+
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1200">
+          <h1 ondblclick="alert('Hi i am inline JS alert')">The story of JavaScript</h1>
+          <p>Built in ten days in 1995. Now it runs the web.</p>
+        </div>
+      </section>
+
+      <!-- FOUR CARDS -->
+      <section class="cards">
+        <article class="card" data-aos="fade-up" data-aos-delay="0">
+          <h3>Who made it</h3>
+          <p>Brendan Eich wrote the first version at Netscape in May 1995.</p>
+        </article>
+        <article class="card" data-aos="fade-up" data-aos-delay="100">
+          <h3>Who owns it</h3>
+          <p>Oracle holds the JavaScript trademark. Nobody owns the language itself.</p>
+        </article>
+        <article class="card" data-aos="fade-up" data-aos-delay="200">
+          <h3>Who runs it</h3>
+          <p>The TC39 committee at Ecma International decides what joins the standard.</p>
+        </article>
+        <article class="card" data-aos="fade-up" data-aos-delay="300">
+          <h3>Where it runs</h3>
+          <p>Browsers, servers, phones and tiny devices all run JavaScript.</p>
+        </article>
+      </section>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="timeline" data-aos="fade-left">
+      <h2>Timeline</h2>
+      <ol>
+        <li><strong>1995</strong> Called Mocha, then LiveScript, then JavaScript.</li>
+        <li><strong>1997</strong> ECMAScript 1 becomes the first standard.</li>
+        <li><strong>2009</strong> Node.js brings JavaScript to servers.</li>
+        <li><strong>2015</strong> ES6 adds classes, modules and arrow functions.</li>
+        <li><strong>Today</strong> A new ECMAScript version ships every year.</li>
+      </ol>
+    </aside>
+
+  </div>
+
+  <!-- FOUNDER SECTION -->
+  <section class="founder-wrap">
+    <div class="founder-box">
+
+      <div class="founder-img" data-aos="fade-right">
+        <img src="images/brendin eich.jpg" alt="Brendan Eich, creator of JavaScript">
+      </div>
+
+      <div class="founder-text" data-aos="fade-left">
+        <h2>Brendan Eich</h2>
+        <p class="role">Creator of JavaScript</p>
+        <p>Brendan Eich was working at Netscape when he wrote the first version of JavaScript in about ten days in May 1995.</p>
+        <p>He later co-founded the Mozilla project, which led to Firefox. In 2015 he co-founded Brave, a privacy-focused browser.</p>
+      </div>
+
+    </div>
+
+    <h2 class="js-title" data-aos="zoom-in">JS</h2>
+
+    <div class="info-boxes">
+      <article class="info" data-aos="flip-left">
+        <h3>Versions</h3>
+        <p>ES1 (1997), ES3 (1999), ES5 (2009), ES6 / ES2015, then a new version every year.</p>
+      </article>
+      <article class="info" data-aos="flip-up" data-aos-delay="150">
+        <h3>Versatility</h3>
+        <p>Websites, servers with Node.js, mobile apps, desktop apps, games and small devices.</p>
+      </article>
+      <article class="info" data-aos="flip-right" data-aos-delay="300">
+        <h3>Popularity</h3>
+        <p>Roughly 98% of websites use it, and it tops developer surveys year after year.</p>
+      </article>
+    </div>
+
+    <h3 class="marquee-title" data-aos="fade-up">Popular frameworks and libraries</h3>
+    <div class="marquee" data-aos="fade-up" data-aos-delay="150">
+      <div class="marquee-track">
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" alt="">React</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vuejs/vuejs-original.svg" alt="">Vue</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/angularjs/angularjs-original.svg" alt="">Angular</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/svelte/svelte-original.svg" alt="">Svelte</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nodejs/nodejs-original.svg" alt="">Node.js</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nextjs/nextjs-original.svg" alt="">Next.js</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/express/express-original.svg" alt="">Express</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jquery/jquery-original.svg" alt="">jQuery</div>
+        <!-- duplicate set for a seamless loop -->
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" alt="">React</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vuejs/vuejs-original.svg" alt="">Vue</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/angularjs/angularjs-original.svg" alt="">Angular</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/svelte/svelte-original.svg" alt="">Svelte</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nodejs/nodejs-original.svg" alt="">Node.js</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nextjs/nextjs-original.svg" alt="">Next.js</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/express/express-original.svg" alt="">Express</div>
+        <div class="logo-item"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/jquery/jquery-original.svg" alt="">jQuery</div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init({ once: true, duration: 800 });</script>
+  <script src="JS/index.js"></script>
+  <script src="JS/script.js"></script>
+  <script src="JS/student-bio.js"></script>
+</body>
+</html>
